@@ -1,3 +1,4 @@
+
 # 🎨 Text-to-3D AI Generator
 
 Generate high-quality 3D models from text descriptions using Neural Radiance Fields (NeRF) and Stable Diffusion.
@@ -242,3 +243,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 If you find this project useful, please consider giving it a star!
 
 ---
+=======
+# text-to-3d-project
+>>>>>>> bdbe07df72eca2f24d33bd6c8faea70d463d25e7
