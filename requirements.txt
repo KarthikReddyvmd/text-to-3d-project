@@ -1,0 +1,36 @@
+# Core ML
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Diffusion Models
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.20.0
+safetensors>=0.3.0
+
+# 3D Processing
+trimesh>=3.22.0
+pymeshlab>=2022.2
+plyfile>=0.9
+
+# Rendering & Visualization
+matplotlib>=3.7.0
+pillow>=9.5.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.8
+opencv-python>=4.8.0
+
+# Progress & Utilities
+tqdm>=4.65.0
+omegaconf>=2.3.0
+wandb>=0.15.0
+
+# Web Interface
+gradio>=3.40.0
+
+# Optional but Recommended
+ninja>=1.11.0
+einops>=0.6.1
